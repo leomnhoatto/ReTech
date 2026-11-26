@@ -1,0 +1,15 @@
+classDiagram
+Cliente <|-- PessoaFisica
+Cliente <|-- PessoaJuridica
+Equipamento <|-- Computador
+Equipamento <|-- Notebook
+Equipamento <|-- Impressora
+OrdemServico --> Cliente
+OrdemServico --> Equipamento
+Estoque o-- Equipamento
+Venda *-- ItemVenda
+RepositorioInterface <|.. Repositorio
+Sistema --> Repositorio
+Sistema --> OrdemServico
+Sistema --> Venda
+Repositorio --> PDO
